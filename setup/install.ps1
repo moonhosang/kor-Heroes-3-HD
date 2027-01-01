@@ -4,21 +4,29 @@
 $ErrorActionPreference = 'Stop'
 $ver = '@VER@'
 $hash = @{ 'setup.cs' = '@CS@'; 'data.bin' = '@DATA@' }
-$url = "https://github.com/moonhosang/kor-Heroes-3-HD/releases/download/$ver"
+$url = "https://github.com/moonhosang/kor-Heroes-3-HD/raw/main/Heroes3HD_Korean_Patch_v$ver.zip"
 function Get-Sha($p) { $s = [Security.Cryptography.SHA256]::Create(); $f = [IO.File]::OpenRead($p); try { [BitConverter]::ToString($s.ComputeHash($f)).Replace('-', '') } finally { $f.Close() } }
 $dir = $PSScriptRoot
 if (-not $dir -or -not (Test-Path -LiteralPath (Join-Path $dir 'setup.cs'))) {
     $dir = Join-Path ([IO.Path]::GetTempPath()) "h3ko-$ver"
     [void][IO.Directory]::CreateDirectory($dir)
     try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]3072 } catch { }
-    foreach ($n in 'setup.cs', 'data.bin', 'install.ps1') {
-        $to = Join-Path $dir $n
-        if ($hash[$n] -and (Test-Path -LiteralPath $to) -and (Get-Sha $to) -eq $hash[$n]) { continue }
-        Write-Host "Downloading $n ..."
-        $w = New-Object Net.WebClient
-        try { $w.Proxy.Credentials = [Net.CredentialCache]::DefaultCredentials } catch { }
-        try { $w.DownloadFile("$url/$n", $to) }
-        catch { Write-Host "Download failed: $($_.Exception.Message)" -ForegroundColor Red; Write-Host "Get the zip file from https://github.com/moonhosang/kor-Heroes-3-HD/releases and run the .cmd file in it."; return }
+    $ok = Test-Path -LiteralPath (Join-Path $dir 'install.ps1')
+    foreach ($n in $hash.Keys) { $p = Join-Path $dir $n; if (-not (Test-Path -LiteralPath $p) -or (Get-Sha $p) -ne $hash[$n]) { $ok = $false } }
+    if (-not $ok) {
+        Write-Host "Downloading Korean patch $ver (about 30 MB) ..."
+        $zip = Join-Path $dir 'patch.zip'
+        try {
+            $w = New-Object Net.WebClient
+            try { $w.Proxy.Credentials = [Net.CredentialCache]::DefaultCredentials } catch { }
+            $w.DownloadFile($url, $zip)
+            # ZipFile is part of .NET 4.5, which comes with Windows 8
+            Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
+            $z = [IO.Compression.ZipFile]::OpenRead($zip)
+            try { foreach ($e in $z.Entries) { if ('setup.cs', 'data.bin', 'install.ps1' -contains $e.Name) { [IO.Compression.ZipFileExtensions]::ExtractToFile($e, (Join-Path $dir $e.Name), $true) } } } finally { $z.Dispose() }
+            [IO.File]::Delete($zip)
+        }
+        catch { Write-Host "Download failed: $($_.Exception.Message)" -ForegroundColor Red; Write-Host "Get the zip file from https://github.com/moonhosang/kor-Heroes-3-HD and run the .cmd file in it."; return }
     }
 }
 foreach ($n in $hash.Keys) { if ((Get-Sha (Join-Path $dir $n)) -ne $hash[$n]) { Write-Host "$n is damaged. Please download it again." -ForegroundColor Red; return } }

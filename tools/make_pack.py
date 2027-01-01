@@ -147,4 +147,10 @@ if __name__=='__main__':
     shutil.copy(f'{R}/setup/setup.cs',f'{D}/setup.cs'); sh=lambda n:hashlib.sha256(open(f'{D}/{n}','rb').read()).hexdigest().upper()
     ps=open(f'{R}/setup/install.ps1',encoding='ascii').read().replace('@VER@',ver).replace('@CS@',sh('setup.cs')).replace('@DATA@',sh('data.bin')); open(f'{D}/install.ps1','w',encoding='ascii',newline='\r\n').write(ps)
     open(f'{D}/설치.cmd','wb').write(open(f'{R}/setup/install.cmd',encoding='ascii').read().replace('\n','\r\n').encode('ascii'))
+    # 올릴 것은 둘뿐이다: 저장소 맨 위의 zip과, 한 줄 설치가 부르는 install.ps1. 시각을 고정해 언제 만들어도 같은 zip이 된다
+    import zipfile; shutil.copy(f'{R}/NOTO_LICENSE.txt',D)
+    with zipfile.ZipFile(f'{R}/Heroes3HD_Korean_Patch_v{ver}.zip','w') as Z:
+        for n in ('data.bin','install.ps1','setup.cs','설치.cmd','NOTO_LICENSE.txt'):
+            i=zipfile.ZipInfo(f'Heroes3HD_Korean_Patch_v{ver}/{n}',(2027,1,1,0,0,0)); i.compress_type=zipfile.ZIP_DEFLATED; Z.writestr(i,open(f'{D}/{n}','rb').read())
+    open(f'{R}/install.ps1','wb').write(open(f'{D}/install.ps1','rb').read())
     print(ver,'파일',len(outs),'결과',sum(len(d) for _,d,_ in outs),'작업',len(b),'꾸러미',len(z.getvalue()))
