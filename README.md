@@ -43,7 +43,7 @@ Heroes of Might & Magic III - HD Edition(히어로즈 오브 마이트 앤 매�
 powershell "[Net.ServicePointManager]::SecurityProtocol=3072; irm https://github.com/moonhosang/kor-Heroes-3-HD/raw/main/install.ps1 | iex"
 ```
 
-<!--step3-->
+![회색 상자 오른쪽의 복사 단추](images/step3.png)
 
 ### 4. 까만 창을 누르고, 붙여 넣은 뒤 Enter를 누릅니다
 붙여 넣기는 까만 창 안에서 **마우스 오른쪽 단추를 한 번 누르면** 됩니다. `Ctrl`을 누른 채 `V`를 눌러도 됩니다. 아래처럼 글이 나타나면 키보드의 **Enter**를 누르세요.
