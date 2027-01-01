@@ -3,7 +3,7 @@
 # No modules, no runtimes, nothing else is installed.
 $ErrorActionPreference = 'Stop'
 $ver = '1.0'
-$hash = @{ 'setup.cs' = 'FFCA4A86425FEA298A6ADA048E288F3890961C3B68834544D62099C57314183A'; 'data.bin' = '503443C80D61E1AC0DA8ABDAAB31E7B6A37CC96E94227217CA2A1048F99D6B00' }
+$hash = @{ 'setup.cs' = 'C309EBB929FD30A3E312C9AD2C6DEF033BF696B326EC207795707F3A995329A5'; 'data.bin' = '503443C80D61E1AC0DA8ABDAAB31E7B6A37CC96E94227217CA2A1048F99D6B00' }
 $url = "https://github.com/moonhosang/kor-Heroes-3-HD/raw/main/Heroes3HD_Korean_Patch_v$ver.zip"
 function Get-Sha($p) { $s = [Security.Cryptography.SHA256]::Create(); $f = [IO.File]::OpenRead($p); try { [BitConverter]::ToString($s.ComputeHash($f)).Replace('-', '') } finally { $f.Close() } }
 $dir = $PSScriptRoot

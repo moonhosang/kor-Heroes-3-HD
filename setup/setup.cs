@@ -233,7 +233,7 @@ namespace H3Ko
             where = new Label { UseMnemonic = false, AutoEllipsis = true, Location = new Point(25, 92), Size = new Size(375, 40) }; pick = Btn("폴더 고르기", 405, 88, 92, 30); state = new Label { Location = new Point(25, 136), Size = new Size(472, 62) };
             bar = new ProgressBar { Location = new Point(28, 202), Size = new Size(466, 12), Maximum = 1000, Visible = false }; go = Btn("설치", 288, 236, 206, 42); go.Font = F(11, FontStyle.Bold); go.BackColor = Gold; go.ForeColor = Color.White; del = Btn("제거", 190, 236, 88, 42);
             Controls.AddRange(new Control[] { where, pick, state, bar, go, del }); AcceptButton = go; ActiveControl = go;
-            pick.Click += delegate { using (var d = new FolderBrowserDialog { Description = "HOMM3 2.0.exe가 있는 게임 폴더를 고르십시오." }) if (d.ShowDialog(this) == DialogResult.OK) { if (Game.Is(d.SelectedPath)) { game = d.SelectedPath; Show2(); } else MessageBox.Show(this, "이 폴더에는 HOMM3 2.0.exe가 없습니다.", Text); } };
+            pick.Click += delegate { using (var d = new OpenFileDialog { Title = "게임 폴더의 HOMM3 2.0.exe를 고르십시오", Filter = "게임 실행 파일|HOMM3 2.0.exe", CheckFileExists = true, InitialDirectory = game ?? "" }) if (d.ShowDialog(this) == DialogResult.OK) { string p = Path.GetDirectoryName(d.FileName); if (Game.Is(p)) { game = p; Show2(); } else MessageBox.Show(this, "이 폴더에는 히어로즈 3 HD 게임이 없습니다.", Text); } };
             go.Click += delegate { Work(false); }; del.Click += delegate { Work(true); }; FormClosing += delegate(object o, FormClosingEventArgs e) { if (busy) e.Cancel = true; };
             game = Game.Find(); Show2();
         }
