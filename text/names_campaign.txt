@@ -1,0 +1,75 @@
+# 캠페인 이름, 지명, 인물. 맵 번역자가 이어 쓴다 (타운 이름은 text/ko/TOWNNAME.txt)
+[campaign]
+Long Live the Queen=여왕 폐하 만세
+Liberation=해방
+Song for the Father=아버지를 위한 노래
+Dungeons and Devils=던전과 악마
+Long Live the King=국왕 폐하 만세
+Spoils of War=전리품
+Seeds of Discontent=불만의 씨앗
+[map]
+Dead and Buried=죽어서 땅속으로
+All for One=하나를 위한 모두
+Knee Deep in the Dead=무릎까지 쌓인 시체
+Titan's Winter=타이탄의 겨울
+Dragon Orb=드래곤의 구슬
+Emerald Isles=에메랄드 군도
+Overthrow Thy Neighbors=네 이웃을 타도하라
+Search for the Grail=성궤를 찾아서
+The Mandate of Heaven=천명
+Myth and Legend=신화와 전설
+[place]
+Angel Gate=에인절게이트
+Angelgate=에인절게이트
+Avantnell=아반트넬
+Battlestead=배틀스테드
+Cloverfield=클로버필드
+Emerald Hills=에메랄드 언덕
+Fair Feather=페어페더
+Firecoast=파이어코스트
+Fire Coast=파이어코스트
+Forestbury=포레스트버리
+Forestdale=포레스트데일
+Forestdon=포레스트던
+Forestlow=포레스트로
+Frostland=프로스트랜드
+Grainrich=그레인리치
+Griffin Cliff=그리핀 절벽
+Gryphon Cliff=그리핀 절벽
+Hillbridge=힐브리지
+Lorn Isle=론 섬
+Marble Garden=마블 가든
+Marshland=마시랜드
+Minewell=마인웰
+Mosswood=모스우드
+Nighon Straits=니곤 해협
+Rancor Coast=랭커 해안
+Rionpoint=라이언포인트
+Southport=사우스포트
+Steadwick Valley=스테드윅 골짜기
+Strongwillow=스트롱윌로
+Vori=보리
+Welnin=웰닌
+Woodgrove=우드그로브
+[people]
+Roland Ironfist=롤랜드 아이언피스트
+Catherine Ironfist=캐서린 아이언피스트
+King Gryphonheart the First=그리폰하트 1세
+Lucifer Kreegan III=루시퍼 크리건 3세
+Clan Kreelah=크릴라 일족
+Dorrell=도렐
+Winstan Langer=윈스턴 랭거
+King Tralossk=트랄로스크 왕
+Duke Winston Boragus=윈스턴 보라거스 공작
+General Morgan Kendal=모건 켄달 장군
+King Vilmar=빌마 왕
+Mot=모트
+Faruk Welnin=파루크 웰닌
+Gold Dragon Queen=골드 드래곤 여왕
+[etc]
+Timber Wars=목재 전쟁
+Grand Vizier=대재상
+Thieves' Guild=도적 길드
+Succession Wars=왕위 계승 전쟁
+Snow Elves=스노우 엘프
+Phynaxia=피낙시아

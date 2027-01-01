@@ -1,0 +1,510 @@
+분류	영문	한국어	근거
+creature	Pikeman	창병	위키
+creature	Halberdier	도끼창병	위키
+creature	Archer	궁수	위키
+creature	Marksman	저격수	위키
+creature	Griffin	그리핀	위키
+creature	Royal Griffin	로얄 그리핀	위키
+creature	Swordsman	검사	위키
+creature	Crusader	크루세이더	위키
+creature	Monk	수도사	위키
+creature	Zealot	열성 수도사	위키
+creature	Cavalier	기사단	위키
+creature	Champion	챔피언	위키
+creature	Angel	천사	위키
+creature	Archangel	대천사	위키
+creature	Centaur	켄타우로스	위키
+creature	Centaur Captain	켄타우로스 대장	위키
+creature	Dwarf	드워프	위키
+creature	Battle Dwarf	배틀 드워프	위키
+creature	Wood Elf	우드 엘프	위키
+creature	Grand Elf	그랜드 엘프	위키
+creature	Pegasus	페가수스	위키
+creature	Silver Pegasus	실버 페가수스	위키
+creature	Dendroid Guard	덴드로이드 가드	위키
+creature	Dendroid Soldier	덴드로이드 솔저	위키
+creature	Unicorn	유니콘	위키
+creature	War Unicorn	워 유니콘	위키
+creature	Green Dragon	그린 드래곤	위키
+creature	Gold Dragon	골드 드래곤	위키
+creature	Gremlin	그렘린	위키
+creature	Master Gremlin	마스터 그렘린	위키
+creature	Stone Gargoyle	돌 가고일	위키
+creature	Obsidian Gargoyle	흑요석 가고일	위키
+creature	Stone Golem	돌 골렘	위키
+creature	Iron Golem	강철 골렘	위키
+creature	Mage	마법사	위키
+creature	Arch Mage	대마법사	위키
+creature	Genie	지니	위키
+creature	Master Genie	마스터 지니	위키
+creature	Naga	나가	위키
+creature	Naga Queen	나가 여왕	위키
+creature	Giant	자이언트	위키
+creature	Titan	타이탄	위키
+creature	Imp	임프	위키
+creature	Familiar	패밀리어	위키
+creature	Gog	고그	위키
+creature	Magog	마고그	위키
+creature	Hell Hound	헬하운드	위키
+creature	Cerberus	케르베로스	위키
+creature	Demon	데몬	위키
+creature	Horned Demon	혼드 데몬	위키
+creature	Pit Fiend	핏 핀드	위키
+creature	Pit Lord	핏 로드	위키
+creature	Efreeti	이프리트	위키
+creature	Efreet Sultan	이프리트 술탄	위키
+creature	Devil	사탄	위키
+creature	Arch Devil	대사탄	위키
+creature	Skeleton	해골 병사	위키
+creature	Skeleton Warrior	해골 전사	위키
+creature	Walking Dead	걸어다니는 시체	위키
+creature	Zombie	좀비	위키
+creature	Wight	와이트	위키
+creature	Wraith	레이스	위키
+creature	Vampire	뱀파이어	위키
+creature	Vampire Lord	뱀파이어 군주	위키
+creature	Lich	리치	위키
+creature	Power Lich	파워 리치	위키
+creature	Black Knight	흑기사	위키
+creature	Dread Knight	공포의 기사	위키
+creature	Bone Dragon	본 드래곤	위키
+creature	Ghost Dragon	고스트 드래곤	위키
+creature	Troglodyte	동굴인	위키
+creature	Infernal Troglodyte	지옥의 동굴인	위키
+creature	Harpy	하피	위키
+creature	Harpy Hag	하피 핵	위키
+creature	Beholder	주시자	위키
+creature	Evil Eye	악마의 눈	위키
+creature	Medusa	메두사	위키
+creature	Medusa Queen	메두사 여왕	위키
+creature	Minotaur	미노타우로스	위키
+creature	Minotaur King	미노타우로스 왕	위키
+creature	Manticore	만티코어	위키
+creature	Scorpicore	스콜피코어	위키
+creature	Red Dragon	레드 드래곤	위키
+creature	Black Dragon	블랙 드래곤	위키
+creature	Goblin	고블린	위키
+creature	Hobgoblin	홉고블린	위키
+creature	Wolf Rider	늑대 기병대	위키
+creature	Wolf Raider	늑대 약탈자	위키
+creature	Orc	오크	위키
+creature	Orc Chieftain	오크 대장	위키
+creature	Ogre	오우거	위키
+creature	Ogre Mage	오우거 마법사	위키
+creature	Roc	로크	위키
+creature	Thunderbird	썬더버드	위키
+creature	Cyclops	사이클롭스	위키
+creature	Cyclops King	사이클롭스 왕	위키
+creature	Behemoth	베헤모스	위키
+creature	Ancient Behemoth	고대 베헤모스	위키
+creature	Gnoll	놀	위키
+creature	Gnoll Marauder	놀 약탈자	위키
+creature	Lizardman	도마뱀 인간	위키
+creature	Lizard Warrior	도마뱀 전사	위키
+creature	Gorgon	고르곤	위키
+creature	Mighty Gorgon	강력한 고르곤	위키
+creature	Serpent Fly	서펀트 플라이	위키
+creature	Dragon Fly	드래곤 플라이	위키
+creature	Basilisk	바실리스크	위키
+creature	Greater Basilisk	거대한 바실리스크	위키
+creature	Wyvern	와이번	위키
+creature	Wyvern Monarch	와이번 군주	위키
+creature	Hydra	히드라	위키
+creature	Chaos Hydra	카오스 히드라	위키
+creature	Air Elemental	공기의 정령	위키
+creature	Earth Elemental	땅의 정령	위키
+creature	Fire Elemental	불의 정령	위키
+creature	Water Elemental	물의 정령	위키
+creature	Gold Golem	황금 골렘	위키
+creature	Diamond Golem	다이아몬드 골렘	위키
+creature	Catapult	투석기	위키
+creature	Ballista	쇠뇌	위키
+creature	First Aid Tent	응급치료 텐트	위키
+creature	Ammo Cart	탄약 수레	위키
+spell	Summon Boat	배 소환	위키
+spell	Scuttle Boat	침몰	위키
+spell	Visions	예견	위키
+spell	View Earth	땅 조망	위키
+spell	Disguise	변장	위키
+spell	View Air	공중 조망	위키
+spell	Fly	비행	위키
+spell	Water Walk	수상 보행	위키
+spell	Dimension Door	차원의 문	위키
+spell	Town Portal	귀환	위키
+spell	Quicksand	모래 함정	위키
+spell	Land Mine	지뢰	위키
+spell	Force Field	중력장	위키
+spell	Fire Wall	불기둥	위키
+spell	Earthquake	지진	위키
+spell	Magic Arrow	마법의 화살	위키
+spell	Ice Bolt	얼음 화살	위키
+spell	Lightning Bolt	번개	위키
+spell	Implosion	내파	위키
+spell	Chain Lightning	연속 번개	위키
+spell	Frost Ring	얼음 고리	위키
+spell	Fireball	파이어볼	위키
+spell	Inferno	화염폭발	위키
+spell	Meteor Shower	소나기 운석	위키
+spell	Death Ripple	죽음의 물결	위키
+spell	Destroy Undead	언데드 파괴	위키
+spell	Armageddon	아마게돈	위키
+spell	Shield	방패	위키
+spell	Air Shield	공기의 방패	미확인
+spell	Fire Shield	불의 방패	위키
+spell	Protection from Air	대기 마법 방어	위키
+spell	Protection from Fire	불 마법 방어	위키
+spell	Prot. from Water	물 마법 방어	미확인
+spell	Prot. from Earth	대지 마법 방어	미확인
+spell	Anti-Magic	마법 거부	위키
+spell	Dispel	해제	위키
+spell	Magic Mirror	마법의 거울	위키
+spell	Cure	치료	위키
+spell	Resurrection	부활	위키
+spell	Animate Dead	시체살리기	위키
+spell	Sacrifice	희생	위키
+spell	Bless	축복	위키
+spell	Curse	저주	위키
+spell	Bloodlust	피의 굶주림	위키
+spell	Precision	정확성	위키
+spell	Weakness	약화	위키
+spell	Stone Skin	석갑	위키
+spell	Disrupting Ray	방해 광선	위키
+spell	Prayer	기원	위키
+spell	Mirth	환희	위키
+spell	Sorrow	슬픔	위키
+spell	Fortune	행운	위키
+spell	Misfortune	불행	위키
+spell	Haste	신속	위키
+spell	Slow	서행	위키
+spell	Slayer	괴물 사냥꾼	위키
+spell	Frenzy	광분	위키
+spell	Fear ( disabled )	공포	미확인
+spell	Counterstrike	반격	위키
+spell	Berserk	버서크	위키
+spell	Hypnotize	최면	위키
+spell	Forgetfulness	망각	위키
+spell	Blind	눈멀기	위키
+spell	Teleport	순간이동	위키
+spell	Remove Obstacle	장애물 제거	위키
+spell	Clone	복제	위키
+spell	Fire Elemental	불의 정령 소환	위키
+spell	Earth Elemental	땅의 정령 소환	위키
+spell	Water Elemental	물의 정령 소환	위키
+spell	Air Elemental	공기의 정령 소환	위키
+spell	Stone Gaze	석화 응시	미확인
+spell	Poison	독	미확인
+spell	Bind	속박	미확인
+spell	Disease	질병	미확인
+spell	Paralyze	마비	미확인
+spell	Age	노화	미확인
+spell	Death Cloud	죽음의 구름	미확인
+spell	Thunderbolt	벼락	미확인
+spell	Dispel Helpful Spells	이로운 마법 해제	미확인
+spell	Death Stare	죽음의 응시	위키
+artifact	Spell Book	마법책	미확인
+artifact	Spell Scroll	마법 스크롤	위키
+artifact	The Grail	성궤	위키
+artifact	Catapult	투석기	위키
+artifact	Ballista	쇠뇌	위키
+artifact	Ammo Cart	탄약 수레	위키
+artifact	First Aid Tent	응급치료 텐트	위키
+artifact	Centaurs Axe	켄타우르스의 도끼	위키
+artifact	Blackshard of the Dead Knight	죽음의 기사의 검	위키
+artifact	Greater Gnoll's Flail	거대한 놀의 도리깨	위키
+artifact	Ogre's Club of Havoc	오우거의 파멸의 곤봉	위키
+artifact	Sword of Hellfire	지옥의 화염검	위키
+artifact	Titan's Gladius	타이탄의 검	위키
+artifact	Shield of the Dwarven Lords	드워프 군주의 방패	위키
+artifact	Shield of the Yawning Dead	절규하는 죽음의 방패	위키
+artifact	Buckler of the Gnoll King	놀 군주의 방패	위키
+artifact	Targ of the Rampaging Ogre	오우거의 방패	위키
+artifact	Shield of the Damned	저주받은 방패	위키
+artifact	Sentinel's Shield	파수병의 방패	위키
+artifact	Helm of the Alabaster Unicorn	유니콘의 투구	위키
+artifact	Skull Helmet	해골 투구	위키
+artifact	Helm of Chaos	혼돈의 투구	위키
+artifact	Crown of the Supreme Magi	최고 마법사의 왕관	위키
+artifact	Hellstorm Helmet	폭풍의 투구	위키
+artifact	Thunder Helmet	천둥의 투구	위키
+artifact	Breastplate of Petrified Wood	석화된 나무 흉갑	위키
+artifact	Rib Cage	늑골 보호대	위키
+artifact	Scales of the Greater Basilisk	거대한 바실리스크 갑옷	위키
+artifact	Tunic of the Cyclops King	사이클롭스의 외투	위키
+artifact	Breastplate of Brimstone	유황 흉갑	위키
+artifact	Titan's Cuirass	타이탄의 갑옷	위키
+artifact	Armor of Wonder	경이의 갑옷	위키
+artifact	Sandals of the Saint	성스러운 샌달	위키
+artifact	Celestial Necklace of Bliss	천상의 환희의 목걸이	위키
+artifact	Lion's Shield of Courage	용맹한 사자 방패	위키
+artifact	Sword of Judgement	심판의 검	위키
+artifact	Helm of Heavenly Enlightenment	거룩한 교화의 투구	위키
+artifact	Quiet Eye of the Dragon	고요한 드래곤의 눈	위키
+artifact	Red Dragon Flame Tongue	붉은 드래곤의 화염검	위키
+artifact	Dragon Scale Shield	드래곤 비늘 방패	위키
+artifact	Dragon Scale Armor	드래곤 비늘 갑옷	위키
+artifact	Dragonbone Greaves	드래곤 뼈 무릎받이	위키
+artifact	Dragon Wing Tabard	드래곤 날개 옷	위키
+artifact	Necklace of Dragonteeth	드래곤 이빨 목걸이	위키
+artifact	Crown of Dragontooth	드래곤 이빨 왕관	위키
+artifact	Still Eye of the Dragon	조용한 드래곤의 눈	위키
+artifact	Clover of Fortune	행운의 클로버	위키
+artifact	Cards of Prophecy	예언자의 카드	위키
+artifact	Ladybird of Luck	행운의 새	위키
+artifact	Badge of Courage	용맹의 뱃지	위키
+artifact	Crest of Valor	용맹의 투구장식	위키
+artifact	Glyph of Gallantry	용기의 문장	미확인
+artifact	Speculum	망원경	위키
+artifact	Spyglass	쌍안경	위키
+artifact	Amulet of the Undertaker	장의사의 목걸이	위키
+artifact	Vampire's Cowl	뱀파이어의 외투	위키
+artifact	Dead Man's Boots	죽은자의 부츠	위키
+artifact	Garniture of Interference	저항의 목걸이	위키
+artifact	Surcoat of Counterpoise	균형의 외투	위키
+artifact	Boots of Polarity	극단의 장화	위키
+artifact	Bow of Elven Cherrywood	엘프 벚나무 활	위키
+artifact	Bowstring of the Unicorn's Mane	유니콘 갈기 활시위	위키
+artifact	Angel Feather Arrows	천사 깃털 화살	위키
+artifact	Bird of Perception	지각의 새	위키
+artifact	Stoic Watchman	냉철한 관찰자	위키
+artifact	Emblem of Cognizance	인지의 문장	위키
+artifact	Statesman's Medal	정치가의 메달	위키
+artifact	Diplomat's Ring	외교관의 반지	위키
+artifact	Ambassador's Sash	대사의 장식띠	위키
+artifact	Ring of the Wayfarer	나그네의 반지	위키
+artifact	Equestrian's Gloves	기병의 장갑	위키
+artifact	Necklace of Ocean Guidance	바다 길잡이의 목걸이	위키
+artifact	Angel Wings	천사의 날개	위키
+artifact	Charm of Mana	마나 팔찌	정발 명시
+artifact	Talisman of Mana	마나의 부적	위키
+artifact	Mystic Orb of Mana	신비한 마나 구슬	위키
+artifact	Collar of Conjuring	마법 목걸이	위키
+artifact	Ring of Conjuring	마법 반지	위키
+artifact	Cape of Conjuring	마법 망토	위키
+artifact	Orb of the Firmament	대기의 구슬	위키
+artifact	Orb of Silt	대지의 구슬	위키
+artifact	Orb of Tempestuous Fire	불의 구슬	위키
+artifact	Orb of Driving Rain	물의 구슬	위키
+artifact	Recanter's Cloak	변절자의 망토	위키
+artifact	Spirit of Oppression	금제의 영혼	위키
+artifact	Hourglass of the Evil Hour	사악한 모래시계	위키
+artifact	Tome of Fire Magic	불 마법의 책	위키
+artifact	Tome of Air Magic	대기 마법의 책	위키
+artifact	Tome of Water Magic	물 마법의 책	위키
+artifact	Tome of Earth Magic	대지 마법의 책	위키
+artifact	Boots of Levitation	수상보행 장화	위키
+artifact	Golden Bow	황금 활	위키
+artifact	Sphere of Permanence	불변의 구슬	위키
+artifact	Orb of Vulnerability	취약성의 구슬	위키
+artifact	Ring of Vitality	활력의 반지	위키
+artifact	Ring of Life	생명의 반지	위키
+artifact	Vial of Lifeblood	피의 유리병	위키
+artifact	Necklace of Swiftness	신속의 목걸이	위키
+artifact	Boots of Speed	신속의 장화	위키
+artifact	Cape of Velocity	신속의 망토	위키
+artifact	Pendant of Dispassion	공평의 펜던트	위키
+artifact	Pendant of Second Sight	시각의 펜던트	위키
+artifact	Pendant of Holiness	성스러운 펜던트	위키
+artifact	Pendant of Life	생명의 펜던트	위키
+artifact	Pendant of Death	죽음의 펜던트	위키
+artifact	Pendant of Free Will	자유의지의 펜던트	위키
+artifact	Pendant of Negativity	부정의 펜던트	위키
+artifact	Pendant of Total Recall	기억의 펜던트	위키
+artifact	Pendant of Courage	용기의 펜던트	위키
+artifact	Everflowing Crystal Cloak	끊임없는 수정 망토	위키
+artifact	Ring of Infinite Gems	끊임없는 보석 반지	위키
+artifact	Everpouring Vial of Mercury	끊임없는 수은 약병	위키
+artifact	Inexhaustible Cart of Ore	끊임없는 철광석 수레	위키
+artifact	Eversmoking Ring of Sulfur	끊임없는 유황 반지	위키
+artifact	Inexhaustible Cart of Lumber	끊임없는 목재 수레	위키
+artifact	Endless Sack of Gold	끊임없는 금 가마니	위키
+artifact	Endless Bag of Gold	무한한 금 가방	위키
+artifact	Endless Purse of Gold	끊임없는 금 주머니	위키
+artifact	Legs of Legion	병사의 다리 조각	위키
+artifact	Loins of Legion	병사의 허리 조각	위키
+artifact	Torso of Legion	병사의 가슴 조각	위키
+artifact	Arms of Legion	병사의 팔 조각	위키
+artifact	Head of Legion	병사의 머리 조각	위키
+artifact	Sea Captain's Hat	선장의 모자	위키
+artifact	Spellbinder's Hat	마법사의 모자	위키
+artifact	Shackles of War	전장의 수갑	위키
+artifact	Orb of Inhibition	금지의 구슬	위키
+skill	Pathfinding	탐험술	위키
+skill	Archery	궁술	위키
+skill	Logistics	병참술	위키
+skill	Scouting	정찰	위키
+skill	Diplomacy	외교술	위키
+skill	Navigation	항해술	위키
+skill	Leadership	지휘력	위키
+skill	Wisdom	지혜	위키
+skill	Mysticism	명상	위키
+skill	Luck	행운	위키
+skill	Ballistics	공성술	위키
+skill	Eagle Eye	독수리의 눈	위키
+skill	Necromancy	심령술	정발 명시
+skill	Estates	재산관리	위키
+skill	Fire Magic	불 마법	위키
+skill	Air Magic	대기 마법	위키
+skill	Water Magic	물 마법	위키
+skill	Earth Magic	대지 마법	위키
+skill	Scholar	교육	위키
+skill	Tactics	전술	위키
+skill	Artillery	포술	위키
+skill	Learning	학습	위키
+skill	Offense	공격술	미확인
+skill	Armorer	갑옷술	위키
+skill	Intelligence	지식	위키
+skill	Sorcery	마술	위키
+skill	Resistance	마법 저항	위키
+skill	First Aid	응급치료	위키
+class	Knight	기사	위키
+class	Cleric	성직자	위키
+class	Ranger	레인저	위키
+class	Druid	드루이드	위키
+class	Alchemist	연금술사	위키
+class	Wizard	위저드	위키
+class	Demoniac	마귀	정발 명시
+class	Heretic	이교도	정발 명시
+class	Death Knight	죽음의 기사	위키
+class	Necromancer	네크로맨서	위키
+class	Overlord	오버로드	위키
+class	Warlock	워락	위키
+class	Barbarian	바바리안	위키
+class	Battle Mage	전투 마법사	위키
+class	Beastmaster	비스트마스터	위키
+class	Witch	마녀	위키
+town	Castle	캐슬	위키
+town	Rampart	램파트	위키
+town	Tower	타워	위키
+town	Inferno	인페르노	정발 명시
+town	Necropolis	네크로폴리스	위키
+town	Dungeon	던전	위키
+town	Stronghold	스트롱홀드	위키
+town	Fortress	포트리스	위키
+hero	Orrin	오린	위키
+hero	Valeska	발래스카	위키
+hero	Edric	에드릭	위키
+hero	Sylvia	실비아	위키
+hero	Lord Haart	하트 경	위키
+hero	Sorsha	소샤	위키
+hero	Christian	크리스챤	위키
+hero	Tyris	티리스	위키
+hero	Rion	라이언	위키
+hero	Adela	아델라	위키
+hero	Cuthbert	커스버트	위키
+hero	Adelaide	아델레이드	위키
+hero	Ingham	잉엄	위키
+hero	Sanya	사냐	위키
+hero	Loynis	로이니스	위키
+hero	Caitlin	케이틀린	위키
+hero	Mephala	메팔라	위키
+hero	Ufretin	우프레틴	위키
+hero	Jenova	제노바	위키
+hero	Ryland	라일란드	위키
+hero	Thorgrim	토그림	위키
+hero	Ivor	이보르	위키
+hero	Clancy	클랜시	위키
+hero	Kyrre	키레	위키
+hero	Coronius	코로니어스	위키
+hero	Uland	울란드	위키
+hero	Elleshar	엘리샤	위키
+hero	Gem	젬	위키
+hero	Malcom	말콤	위키
+hero	Melodia	멜로디아	위키
+hero	Alagar	알라가	위키
+hero	Aeris	에어리스	위키
+hero	Piquedram	피케드람	위키
+hero	Thane	테인	위키
+hero	Josephine	죠세핀	위키
+hero	Neela	닐라	위키
+hero	Torosar	토로사	위키
+hero	Fafner	파프너	위키
+hero	Rissa	리사	위키
+hero	Iona	이오나	위키
+hero	Astral	아스트럴	위키
+hero	Halon	헤일론	위키
+hero	Serena	세레나	위키
+hero	Daremyth	다레미스	위키
+hero	Theodorus	테오도러스	위키
+hero	Solmyr	솔미르	위키
+hero	Cyra	사이라	위키
+hero	Aine	아인	위키
+hero	Fiona	피오나	위키
+hero	Rashka	라쉬카	위키
+hero	Marius	마리우스	위키
+hero	Ignatius	이그나티어스	위키
+hero	Octavia	옥타비아	위키
+hero	Calh	칼	위키
+hero	Pyre	파이어	위키
+hero	Nymus	니무스	위키
+hero	Ayden	에이든	위키
+hero	Xyron	크시론	위키
+hero	Axsis	액시스	위키
+hero	Olema	올레마	위키
+hero	Calid	칼리드	위키
+hero	Ash	애쉬	위키
+hero	Zydar	지다르	위키
+hero	Xarfax	크사르팍스	위키
+hero	Straker	스트레이커	위키
+hero	Vokial	보키얼	위키
+hero	Moandor	모운더	위키
+hero	Charna	차르나	위키
+hero	Tamika	타미카	위키
+hero	Isra	이스라	위키
+hero	Clavius	클라비어스	위키
+hero	Galthran	갈스란	위키
+hero	Septienna	셉티나	위키
+hero	Aislinn	아이슬린	위키
+hero	Sandro	산드로	위키
+hero	Nimbus	님부스	위키
+hero	Thant	싼트	위키
+hero	Xsi	크사이	위키
+hero	Vidomina	비도미나	위키
+hero	Nagash	나가쉬	위키
+hero	Lorelei	로렐라이	위키
+hero	Arlach	알라크	위키
+hero	Dace	데이스	위키
+hero	Ajit	아지트	위키
+hero	Damacon	다마콘	위키
+hero	Gunnar	거너	위키
+hero	Synca	싱카	위키
+hero	Shakti	샤크티	위키
+hero	Alamar	알라마	위키
+hero	Jaegar	재가	위키
+hero	Malekith	말레키스	위키
+hero	Jeddite	제다이트	위키
+hero	Geon	게온	위키
+hero	Deemer	데머	위키
+hero	Sephinroth	세핀로스	위키
+hero	Darkstorn	다크스톤	위키
+hero	Yog	요그	위키
+hero	Gurnisson	거니슨	위키
+hero	Jabarkas	자바카스	위키
+hero	Shiva	시바	위키
+hero	Gretchin	그레친	위키
+hero	Krellion	크렐리온	위키
+hero	Crag Hack	크랙 핵	위키
+hero	Tyraxor	타이락소	위키
+hero	Gird	거드	위키
+hero	Vey	베이	위키
+hero	Dessa	데싸	위키
+hero	Terek	테렉	위키
+hero	Zubin	쥬빈	위키
+hero	Gundula	군둘라	위키
+hero	Oris	오리스	위키
+hero	Saurug	사우럭	위키
+hero	Bron	브론	위키
+hero	Drakon	드라콘	위키
+hero	Wystan	와이스탄	위키
+hero	Tazar	타자르	위키
+hero	Alkin	알킨	위키
+hero	Korbac	코백	위키
+hero	Gerwulf	거울프	위키
+hero	Broghild	브로길드	위키
+hero	Mirlanda	머란다	위키
+hero	Rosic	로식	위키
+hero	Voy	보이	위키
+hero	Verdish	버디쉬	위키
+hero	Merist	메리스트	위키
+hero	Styg	스티그	위키
+hero	Andra	안드라	위키
+hero	Tiva	티바	위키

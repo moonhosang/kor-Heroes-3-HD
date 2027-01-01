@@ -1,0 +1,20 @@
+#include <winver.h>
+#ifndef VER
+#define VER "0"
+#endif
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+  BLOCK "StringFileInfo" BEGIN BLOCK "041204B0" BEGIN
+    VALUE "CompanyName", "moonhosang"
+    VALUE "FileDescription", "Heroes 3 HD Korean text engine (github.com/moonhosang/kor-Heroes-3-HD)"
+    VALUE "ProductName", "Heroes 3 HD Korean"
+    VALUE "FileVersion", VER
+    VALUE "ProductVersion", VER
+    VALUE "OriginalFilename", "version.dll"
+  END END
+  BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x412, 1200 END
+END
