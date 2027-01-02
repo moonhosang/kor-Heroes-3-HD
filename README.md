@@ -3,7 +3,7 @@
 Heroes of Might & Magic III - HD Edition(히어로즈 오브 마이트 앤 매직 3 HD, Steam) 비공식 한국어 패치입니다. 메뉴, 도움말, 유닛과 마법 설명, 캠페인, 시나리오 맵, 영상 자막은 물론 그림에 그려진 글자까지 번역했습니다. 용어는 한국어 정발판과 국내 팬들이 써 온 말을 따랐습니다.
 
 > ### ⚠️ 이름이 `- HD Edition`으로 끝나는 게임만 됩니다
-> Steam에는 이름이 비슷한 히어로즈 3가 여러 개 있습니다. **한글 이름으로 나오는 "히어로즈 오브 마이트 앤 매직 III"는 다른 게임이라 이 패치를 쓸 수 없습니다.** [어느 게임인지 확인하기](#내-게임이-맞는지-확인하기)
+> Steam에는 이름이 비슷한 히어로즈 3가 여러 개 있습니다. **한글 이름으로 나오는 "히어로즈 오브 마이트 앤 매직 III"는 다른 게임입니다.** 그 게임에는 **[전용 한국어 패치](https://github.com/moonhosang/kor-Heroes-of-Might-and-Magic-III)** 를 쓰세요. [어느 게임인지 확인하기](#내-게임이-맞는지-확인하기)
 
 **[내 게임이 맞는지 확인하기](#내-게임이-맞는지-확인하기)** · **[설치하러 가기](#설치)** · [게임 폴더를 못 찾을 때](#게임-폴더를-못-찾을-때) · [제거와 버전 바꾸기](#제거와-버전-바꾸기)
 
@@ -34,7 +34,7 @@ Steam 라이브러리에서 이름을 보세요. **영어 이름 끝에 `- HD Ed
 | Steam에 나오는 이름 | 이 패치 | 어떤 게임인가 | 게임 폴더의 실행 파일 |
 |---|---|---|---|
 | **[Heroes of Might & Magic III - HD Edition](https://store.steampowered.com/app/297000/)** | **됩니다** | 2015년에 나온 HD판. 원작 "에라시아의 부활"만 들어 있고 확장팩은 없음 | `HOMM3 2.0.exe` |
-| [히어로즈 오브 마이트 앤 매직 III](https://store.steampowered.com/app/4921760/) | 안 됩니다 | 2026년 8월 Steam에 나온 1999년 원작. 확장팩 "아마겟돈 블레이드"와 "쉐도우 오브 데스"가 들어 있음 | `heroes3.exe` |
+| [히어로즈 오브 마이트 앤 매직 III](https://store.steampowered.com/app/4921760/) | 안 됩니다. [전용 패치](https://github.com/moonhosang/kor-Heroes-of-Might-and-Magic-III)가 있습니다 | 2026년 8월 Steam에 나온 1999년 원작. 확장팩 "아마겟돈 블레이드"와 "쉐도우 오브 데스"가 들어 있음 | `heroes3.exe` |
 | [Heroes of Might and Magic III: Horn of the Abyss](https://store.steampowered.com/app/5061200/) | 안 됩니다 | 팬이 만든 확장팩 | `h3hota.exe` |
 
 - **이름이 한글이라고 한국어판은 아닙니다.** Steam 상점에서 제목만 한글로 보이는 것이고, 세 게임 모두 공식 한국어가 없습니다.
@@ -170,3 +170,4 @@ powershell "[Net.ServicePointManager]::SecurityProtocol=3072; irm https://github
 - [Heroes of Might & Magic III - HD Edition (히어로즈 오브 마이트 앤 매직 3 HD)](https://github.com/moonhosang/kor-Heroes-3-HD)
 - [Mary Skelter Finale (신옥탑 메리스켈터 Finale)](https://github.com/moonhosang/kor-Mary-Skelter-Finale)
 - [XenoShyft (제노쉬프트)](https://github.com/moonhosang/kor-XenoShyft)
+- [Heroes of Might and Magic III (히어로즈 오브 마이트 앤 매직 III)](https://github.com/moonhosang/kor-Heroes-of-Might-and-Magic-III)
